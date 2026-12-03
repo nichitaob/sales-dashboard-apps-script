@@ -1,5 +1,7 @@
 # Sales dashboard in Google Sheets
 
+**Live demo:** https://nichitaob.github.io/sales-dashboard-apps-script/ (web dashboard with sample data)
+
 Sales report for a small coffee roaster that lives entirely in its Google Sheet: a "Raport" tab with summary
 tables and native charts, a web dashboard served by Apps Script, and a weekly e-mail with the numbers and
 two or three plain-language findings.
